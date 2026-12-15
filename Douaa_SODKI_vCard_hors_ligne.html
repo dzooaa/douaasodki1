@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Douaa SODKI – ProCard Maroc</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<style>
+:root{--bg:#000;--ink:#fff;--mute:#a9a6c4;--violet:#a855f7;--blue:#3b4dff;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box;margin:0}
+html,body{min-height:100%;background:var(--bg);color:var(--ink);font-family:"Helvetica Neue",Arial,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{display:flex;justify-content:center;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.card{background:radial-gradient(420px 360px at 8% 6%,rgba(120,70,255,.55),transparent 70%),radial-gradient(460px 420px at 100% 92%,rgba(59,77,255,.5),transparent 70%),radial-gradient(360px 300px at 50% 38%,rgba(168,85,247,.28),transparent 72%);position:relative;width:100%;max-width:440px;min-height:100vh;overflow:hidden;padding:56px 24px 120px;display:flex;flex-direction:column;align-items:center}
+.wave{position:absolute;pointer-events:none;z-index:0}
+.w1{top:-30px;left:-70px;width:360px;height:500px}
+.w2{bottom:-40px;right:-90px;width:380px;height:540px}
+.card>*:not(.wave){position:relative;z-index:1}
+.logo{font-size:clamp(46px,15vw,64px);font-weight:700;letter-spacing:-.04em;line-height:1;margin-top:28px}
+.maroc{align-self:flex-end;margin:6px 6px 0 0;font-size:13px;letter-spacing:.32em;font-weight:400;color:var(--ink)}
+.logo-wrap{display:flex;flex-direction:column;align-items:center}
+.logo-wrap .maroc{align-self:flex-end}
+.name{display:flex;align-items:center;gap:14px;width:100%;margin-top:34px;font-size:22px;white-space:nowrap}
+.name:before,.name:after{content:"";flex:1;height:2px;background:linear-gradient(90deg,transparent,var(--violet))}
+.name:after{background:linear-gradient(270deg,transparent,var(--violet))}
+.name b{font-weight:800}
+.role{margin-top:10px;color:var(--mute);font-size:15px}
+.save{width:100%;max-width:392px;border:0;border-radius:999px;padding:17px 20px;font:700 16px inherit;font-family:inherit;color:#fff;cursor:pointer;background:linear-gradient(100deg,var(--blue),var(--violet));box-shadow:0 10px 30px -10px rgba(120,80,255,.8);display:flex;align-items:center;justify-content:center;gap:10px}
+.save:active{transform:scale(.98)}
+.save:focus-visible,.row:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.list{margin-top:22px;width:100%;display:flex;flex-direction:column;gap:10px}
+.row{display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.04);color:inherit;text-decoration:none;backdrop-filter:blur(6px)}
+.row:hover{border-color:var(--violet)}
+.ic{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(59,77,255,.35),rgba(168,85,247,.35))}
+.ic svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ic svg.f{fill:#fff;stroke:none}
+.t{display:flex;flex-direction:column;min-width:0}
+.t small{color:var(--mute);font-size:12px}
+.t span{font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:4;display:flex;justify-content:center;padding:28px 24px calc(16px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(0,0,0,0),#000 45%)}
+.toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:#fff;color:#000;padding:12px 18px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;transition:.25s;z-index:5;max-width:90%;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="card">
+<svg class="wave w1" viewBox="0 0 300 420" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b4dff"/><stop offset="1" stop-color="#a855f7"/></linearGradient><filter id="b"><feGaussianBlur stdDeviation="6"/></filter></defs><path d="M0 0H220C200 120 120 230 0 330Z" fill="none" stroke="url(#g1)" stroke-width="6" filter="url(#b)"/><path d="M0 0H190C170 110 100 200 0 280Z" fill="rgba(80,40,190,.35)" stroke="url(#g1)" stroke-width="2.5"/></svg>
+<svg class="wave w2" viewBox="0 0 320 460" aria-hidden="true"><path d="M320 40C250 90 210 200 190 460H320Z" fill="none" stroke="url(#g1)" stroke-width="6" filter="url(#b)"/><path d="M320 120C270 170 240 260 230 460H320Z" fill="rgba(80,40,190,.35)" stroke="url(#g1)" stroke-width="2.5"/></svg>
+
+<div class="logo-wrap"><div class="logo">ProCard</div><div class="maroc">MAROC</div></div>
+<div class="name"><span>Douaa <b>SODKI</b></span></div>
+<p class="role">Fondatrice de ProCard Maroc</p>
+
+
+<nav class="list">
+<a class="row" href="tel:+212603598393"><span class="ic"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span><span class="t"><small>Téléphone</small><span>06 03 59 83 93</span></span></a>
+<a class="row" href="https://wa.me/212603598393"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8 19.5Z"/><path d="M9 9.5c.3 2 2.5 4.2 5 5l1.2-1.2-1.8-1-.8.6c-.8-.4-1.5-1.1-1.9-1.9l.6-.8-1-1.8Z"/></svg></span><span class="t"><small>WhatsApp</small><span>06 03 59 83 93</span></span></a>
+<a class="row" href="mailto:procardmaroc@gmail.com"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span class="t"><small>Email</small><span>procardmaroc@gmail.com</span></span></a>
+<a class="row" href="https://procardmaroc.netlify.app/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></span><span class="t"><small>Site web</small><span>procardmaroc.netlify.app</span></span></a>
+<a class="row" href="https://www.linkedin.com/company/145513927/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M12 13a2.5 2.5 0 0 1 5 0v3"/></svg></span><span class="t"><small>LinkedIn</small><span>ProCard Maroc</span></span></a>
+<a class="row" href="https://www.instagram.com/procardmaroc/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="f" cx="17.2" cy="6.8" r="1"/></svg></span><span class="t"><small>Instagram</small><span>@procardmaroc</span></span></a>
+</nav>
+</main>
+<div class="bar"><button class="save" id="save" type="button">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
+Enregistrer le contact</button></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+(function(){
+var vcf=["BEGIN:VCARD","VERSION:3.0","N:SODKI;Douaa;;;","FN:Douaa SODKI","ORG:ProCard Maroc","TITLE:Fondatrice",
+"TEL;TYPE=CELL,VOICE,WHATSAPP:+212603598393","EMAIL;TYPE=INTERNET,WORK:procardmaroc@gmail.com",
+"URL;TYPE=WORK:https://procardmaroc.netlify.app/","URL;TYPE=LinkedIn:https://www.linkedin.com/company/145513927/",
+"URL;TYPE=Instagram:https://www.instagram.com/procardmaroc/","ADR;TYPE=WORK:;;;Casablanca;;;Maroc",
+"NOTE:Fondatrice de ProCard Maroc - cartes NFC et profils digitaux","END:VCARD",""].join("\r\n");
+var t=document.getElementById("toast"),tm;
+function say(m){t.textContent=m;t.classList.add("on");clearTimeout(tm);tm=setTimeout(function(){t.classList.remove("on")},2600)}
+document.getElementById("save").addEventListener("click",function(){
+ try{
+  var blob=new Blob([vcf],{type:"text/vcard;charset=utf-8"});
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);a.download="Douaa_SODKI_ProCard_Maroc.vcf";
+  document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},1500);
+  say("Fiche contact prête : ouvrez-la pour l'ajouter");
+ }catch(e){
+  location.href="data:text/vcard;charset=utf-8,"+encodeURIComponent(vcf);
+ }
+});
+})();
+</script>
+</body>
+</html>
